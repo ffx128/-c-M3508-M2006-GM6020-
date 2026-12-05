@@ -1,0 +1,6 @@
+build
+mx.scratch
+!.settings
+tools/__pycache__/
+tools/motor_driver_config.json
+tools/logs/

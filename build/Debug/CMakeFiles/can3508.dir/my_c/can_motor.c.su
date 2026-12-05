@@ -1,0 +1,16 @@
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:108:16:CanMotor_Index	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:116:16:CanMotor_ValidId	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:124:16:CanMotor_IsC620Model	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:133:16:CanMotor_IsGm6020Model	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:141:16:CanMotor_AnyC620HighAssigned	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:158:16:CanMotor_AnyGm6020Assigned	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:172:6:CanMotor_Init	56	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:238:9:CanMotor_IsReady	4	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:243:6:CanMotor_SetCurrentRaw	32	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:284:26:CanMotor_SendFrame	72	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:377:6:CanMotor_Send	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:415:10:CanMotor_GetGm6020TxRejects	4	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:420:6:CanMotor_Task	32	static,ignoring_inline_asm
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:442:9:CanMotor_GetMeasure	40	static,ignoring_inline_asm
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:459:9:CanMotor_IsOnline	16	static
+D:/ccc/RM/test/CANmotor/my_c/can_motor.c:474:6:HAL_CAN_RxFifo0MsgPendingCallback	80	static

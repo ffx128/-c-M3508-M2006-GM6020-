@@ -1,0 +1,3 @@
+D:/ccc/RM/test/CANmotor/my_c/telemetry.c:32:6:HAL_UART_TxCpltCallback	16	static
+D:/ccc/RM/test/CANmotor/my_c/telemetry.c:40:6:Telemetry_Init	8	static
+D:/ccc/RM/test/CANmotor/my_c/telemetry.c:149:6:Telemetry_Task	184	static
